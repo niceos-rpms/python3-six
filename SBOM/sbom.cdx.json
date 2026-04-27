@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/six"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-six",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-six"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.16.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c6bf83d4bca5818903a841601015d796f984a9e476f5dd6e81a554d9307fccc7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4c204accc80dce59ad9c29ba80a5c2545c69bf57aa66802e0887d2080fe3ddd9"
+        }
+      ],
+      "purl": "pkg:rpm/python3-six@1.16.0-1",
+      "type": "library",
+      "version": "1.16.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926"
+        }
+      ],
+      "name": "six-1.16.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/s/six/six-1.16.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "six-1.16.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "six",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-six"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-six"
+        }
+      ],
+      "purl": "pkg:pypi/six@1.16.0",
+      "type": "library",
+      "version": "1.16.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/six"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-six",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-six"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.16.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "c6bf83d4bca5818903a841601015d796f984a9e476f5dd6e81a554d9307fccc7"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4c204accc80dce59ad9c29ba80a5c2545c69bf57aa66802e0887d2080fe3ddd9"
+        }
+      ],
+      "purl": "pkg:rpm/python3-six@1.16.0-1",
+      "type": "library",
+      "version": "1.16.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-six:python3-six:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Provides": [
+      "python%{python3_version}dist(six)"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/six@1.16.0",
+    "purl_rpm": "pkg:rpm/python3-six@1.16.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "six",
+      "version": "1.16.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4c204accc80dce59ad9c29ba80a5c2545c69bf57aa66802e0887d2080fe3ddd9",
+  "metadata_format": 2,
+  "package_dir": "python3-six",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-six.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "six-1.16.0.tar.gz",
+        "gost12": "b47d5839001cd187535bb3739b2b1ae463ba3e03ccc3cda987e61cc6da815134",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "six-1.16.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/s/six/six-1.16.0.tar.gz",
+        "sha256": "1e61c37477a1626458e36f7b1d82aa5c9b094fa4802892072e49de9c60c4c926",
+        "size": 34041,
+        "token": "https://files.pythonhosted.org/packages/source/s/six/six-1.16.0.tar.gz",
+        "wanted": "six-1.16.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.16.0-1",
+    "gost12": "4f6b3c29cf1c7526fd8cd7ddc503885bafce7dd6f2ec1a92ac847959ac0bc659",
+    "license": "MIT",
+    "name_tag": "python3-six",
+    "preprocessed_sha256": "d87654214fd7d3e81c5e613c7a8c0e440c55591554e8897ef3ad1a5116036553",
+    "release": "1",
+    "sha256": "c6bf83d4bca5818903a841601015d796f984a9e476f5dd6e81a554d9307fccc7",
+    "summary": "Utilities for writing code that is compatible with Python 2 and 3",
+    "url": "https://pypi.org/project/six",
+    "version": "1.16.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}
